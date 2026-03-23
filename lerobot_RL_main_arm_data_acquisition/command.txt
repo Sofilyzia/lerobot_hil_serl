@@ -1,0 +1,5 @@
+激活python环境
+conda activate lerobot_RL_main_arm_data_acquisition
+
+采集rl数据集
+python -m lerobot.rl.gym_manipulator --config_path env_config_record.json
